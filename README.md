@@ -18,7 +18,7 @@
 ## Links
 
 - https://horizon-riptide.vercel.app/
-- http://dsc.gg/horizon-community
+- https://discord.gg/fcvBXm7Xpk
 
 ---
 
