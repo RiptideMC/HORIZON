@@ -31,7 +31,7 @@
 
 </div>
 
-### *v5.0 has officially launched! There are still a few bugs, so I will be frequently updating it. If you find any issues, please notify me or open a ticket. You can also open a GitHub issue and I will get to it as soon as possible. Note: The game engine bug is FIXED!*
+### *HORIZON is going through major renovations, including catching up to GUST, fixing errors, and increasing speed! If you find any issues, please notify me via the Discord or open a ticket. You can also open a GitHub issue and I will get to it as soon as possible. Note: OMG GUST's speed update is actually crazy im implementing it for sure omg wow wow wow so that might replace the multi-thread engine setup that is currently in our build. This is gonna be good!*
 
 </div>
 
